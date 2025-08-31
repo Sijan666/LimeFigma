@@ -1,0 +1,455 @@
+/* all common css start here */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+a,a:hover{
+    text-decoration: none;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+
+ul,ol{
+    list-style-type: none;
+}
+/* all common css end here */
+
+
+
+/* header part start */
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding-top: 30px;
+}
+
+.nav-item{
+    padding: 0 10px !important;
+}
+
+.nav-link{
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    transition: .5s;
+}
+.nav-link:hover{
+    color: #00DD00;
+}
+
+.headerBtn{
+    margin-left: 10px;
+    padding: 15px 25px;
+    font-size: 14px;
+    color: black;
+    font-weight: 400;
+    background: #00DD00;
+    border-radius: 40px;
+    border: 1px solid #00DD00;
+    transition: .5s;
+}
+.headerBtn:hover{
+    border: 1px solid white;
+    color: white;
+    background: transparent;
+}
+/* header part end */
+
+
+
+/* banner part start */
+#bannerPart{
+    padding-bottom: 325px;
+    padding-top: 410px;
+    background: url(../images/Main.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.bannerText h1{
+    font-size: 72px;
+    font-weight: 400;
+    color: white;
+}
+
+.bannerBtn{
+    padding-top: 45px;
+}
+
+.bnrBtn{
+    margin-left: 10px;
+    padding: 15px 25px;
+    font-size: 14px;
+    color: white;
+    font-weight: 400;
+    background: transparent;
+    border-radius: 40px;
+    border: 1px solid white;
+    transition: .5s;
+}
+.bnrBtn:hover{
+    border: 1px solid #00DD00;
+    color: white;
+    background: #00DD00;
+}
+/* banner part end */
+
+
+
+/* vehicles part start */
+#vehiclesPart{
+    padding-top: 80px;
+    padding-bottom: 90px;
+    background: white;
+}
+
+.vehicleText{
+    padding-top: 10px;
+}
+
+.vehicleText p{
+    font-size: 20px;
+    color: #00DD00;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+
+.vehicleText h3{
+    font-size: 40px;
+    font-weight: 400;
+    color: black;
+    padding-bottom: 75px;
+}
+
+.vehicles{
+    background: #EEEEEE;
+    border-radius: 20px;
+    padding: 80px 80px;
+}
+.vehicles p{
+    padding-top: 35px;
+    font-size: 20px;
+    font-weight: 400;
+    color: black;
+}
+/* vehicles part end */
+
+
+/* App part start */
+#appPart{
+    padding-top: 80px;
+    padding-bottom: 130px;
+    background: #EEEEEE;
+}
+
+.appText{
+    padding-top: 10px;
+}
+
+.appText p{
+    font-size: 20px;
+    color: #00DD00;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+
+.appText h3{
+    font-size: 40px;
+    font-weight: 400;
+    color: black;
+    padding-bottom: 75px;
+}
+
+.appItem{
+    border-radius: 20px;
+}
+
+.appImg img{
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+}
+
+.appItemText{
+    display: flex;
+    padding: 45px 45px 70px;
+    background: white;
+    height: 155px;
+    border-radius: 0 0 20px 20px;
+}
+
+.appItemText h6{
+    font-size: 20px;
+    font-weight: 400;
+    color: #00DD00;
+    padding-right: 20px;
+}
+
+.appItemText p {
+    margin-top: -4px;
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+    line-height: 25px;
+}
+/* App part end */
+
+
+
+/* Locations part start */
+#locationPart{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background: white;
+}
+
+.locationText{
+    padding-top: 10px;
+}
+
+.locationText p{
+    font-size: 20px;
+    color: #00DD00;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+
+.locationText h3{
+    font-size: 40px;
+    font-weight: 400;
+    color: black;
+    padding-bottom: 75px;
+}
+
+.citiEs{
+    border-radius: 0 0 20px 20px;
+}
+
+.citiesImg img{
+    width: 100%;
+    border-radius: 0 0 20px 20px;
+}
+
+.citiesText{
+    padding-top: 35px;
+    padding-bottom: 10px;
+}
+
+.citiesText a{
+    font-size: 20px;
+    font-weight: 400;
+    color: black;
+    border-bottom: 1px solid black;
+}
+
+.citiesText i{
+    border-bottom: none;
+    margin-left: 10px;
+}
+/* Locations part end */
+
+
+/* Why part start */
+#whyPart{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background: #EEEEEE;
+}
+
+.whyText{
+    padding-top: 10px;
+}
+
+.whyText p{
+    font-size: 20px;
+    color: #00DD00;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+
+.whyText h3{
+    font-size: 40px;
+    font-weight: 400;
+    color: black;
+    padding-bottom: 75px;
+}
+
+.whyItem{
+    border-radius: 0 0 20px 20px;
+}
+
+.whyImg img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.whyItemText{
+    padding-top: 35px;
+    padding-bottom: 10px;
+}
+
+.whyItemText a{
+    font-size: 20px;
+    font-weight: 400;
+    color: black;
+    border-bottom: 1px solid black;
+}
+/* Why part end */
+
+
+
+/* news part start */
+#newsPart{
+    padding-top: 80px;
+    padding-bottom: 55px;
+    background: #1E1E1E;
+}
+
+.newsText{
+    padding-top: 10px;
+}
+
+.newsText p{
+    font-size: 20px;
+    color: #00DD00;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+
+.newsText h3{
+    font-size: 40px;
+    font-weight: 400;
+    color: white;
+    padding-bottom: 75px;
+}
+
+.newsItem{
+    border-radius: 20px;
+}
+
+.newsImg img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.newsItemText{
+    height: 265px;
+}
+
+.newsItemText h4{
+    padding-top: 25px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #00DD00;
+}
+.newsItemText p{
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 44.8px;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    height: 200px;
+}
+
+.newsItemText h6{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+
+.newsBtn{
+    padding-top: 85px;
+}
+/* news part end */
+
+
+
+/* download part start */
+#downloadPart{
+    padding-top: 95px;
+    padding-bottom: 95px;
+    background: #1A1A1A;
+}
+
+.downloadText h3{
+    font-size: 40px;
+    font-weight: 400;
+    color: white;
+}
+
+.downBtn{
+    padding-top: 30px;
+}
+/* download part end */
+
+
+
+/* footer part start */
+#footerPart{
+    padding-top: 80px;
+    padding-bottom: 100px;
+    background: black;
+}
+
+.footerImg{
+    height: 300px;
+}
+
+.footerLine{
+    height: 300px;
+}
+
+.footerLine p{
+    font-size: 20px;
+    font-weight: 400;
+    color: white;
+}
+
+.links{
+    padding-top: 45px;
+}
+
+.links a{
+    display: block;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #939292;
+}
+
+.socialLinksFooter{
+    display: flex;
+    padding-top: 40px;
+}
+
+.socialLinksFooter a{
+    height: 30px;
+    width: 30px;
+    background: white;
+    border: 1px solid white;
+    font-size: 15px;
+    padding: 4px 0;
+    border-radius: 50%;
+    color: black;
+    margin-right: 10px;
+    transition: .5s;
+}
+
+.socialLinksFooter a:hover{
+    color: white;
+    background: transparent;
+    border: 1px solid white;
+}
+
+/* footer part end */
